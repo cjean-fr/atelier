@@ -1,0 +1,303 @@
+/* Hacker News, as news.ycombinator.com draws it: Verdana, #f6f6ef page, #ff6600 bar, grey #828282 text. */
+body,
+td {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 10pt;
+  color: #828282;
+}
+body {
+  margin: 8px;
+}
+a {
+  color: #000;
+  text-decoration: none;
+}
+a:visited {
+  color: #828282;
+}
+#hnmain {
+  width: 85%;
+  min-width: 796px;
+  background: #f6f6ef;
+}
+.bar {
+  background: #ff6600;
+}
+.barin {
+  width: 100%;
+  padding: 2px;
+}
+.logocell {
+  width: 18px;
+  padding-right: 4px;
+}
+.logocell img {
+  display: block;
+  border: 1px solid #fff;
+}
+.navcell {
+  line-height: 12pt;
+  height: 10px;
+}
+.logincell {
+  text-align: right;
+  padding-right: 4px;
+}
+.pagetop {
+  font-size: 10pt;
+  color: #222;
+  line-height: 12px;
+}
+.pagetop a:visited {
+  color: #000;
+}
+.pagetop .topsel,
+.pagetop .topsel:visited {
+  color: #fff;
+}
+.hnname {
+  margin-left: 1px;
+  margin-right: 5px;
+}
+.gap {
+  height: 10px;
+}
+
+/* the stories: one row of the original table, three columns (rank, vote, title) over a subtext line */
+.stories {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.story {
+  display: grid;
+  grid-template-columns: 19px 13px 1fr;
+  margin-bottom: 5px;
+}
+.rank {
+  text-align: right;
+  align-self: start;
+}
+.votelinks {
+  display: block;
+  text-align: center;
+}
+.votearrow {
+  display: block;
+  width: 10px;
+  height: 10px;
+  margin: 3px 2px 6px;
+  background: url("/triangle.svg") no-repeat;
+  background-size: 10px;
+}
+.title {
+  grid-column: 3;
+  grid-row: 1;
+  align-self: center;
+  overflow: hidden;
+}
+.story .rank {
+  grid-column: 1;
+  grid-row: 1;
+}
+.story .votelinks {
+  grid-column: 2;
+  grid-row: 1;
+}
+.subtext {
+  grid-column: 3;
+  grid-row: 2;
+  font-size: 7pt;
+  color: #828282;
+}
+.title a {
+  word-break: break-word;
+}
+.sitebit {
+  font-size: 8pt;
+  color: #828282;
+}
+.subtext a:hover,
+.comhead a:hover {
+  text-decoration: underline;
+}
+.subtext a,
+.subtext a:visited,
+.comhead a,
+.comhead a:visited {
+  color: #828282;
+}
+.more {
+  margin: 10px 0 0;
+  padding-left: 48px;
+}
+.more a {
+  color: #000;
+}
+
+/* an item and its comments */
+.item {
+  display: block;
+}
+.fatitem {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  margin: 3px 0 14px;
+}
+.fatitem .votelinks {
+  grid-column: 1;
+  grid-row: 1;
+}
+.fatitem .title {
+  grid-column: 2;
+  grid-row: 1;
+}
+.fatitem .subtext {
+  grid-column: 2;
+  grid-row: 2;
+  margin-top: 4px;
+}
+.toptext {
+  grid-column: 2;
+  grid-row: 3;
+  margin-top: 14px;
+  color: #000;
+  overflow-wrap: anywhere;
+}
+.comments,
+.replies {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.replies {
+  padding-left: 40px;
+}
+.comment {
+  position: relative;
+  padding-left: 18px;
+  margin: 0 0 10px;
+}
+.comment .votelinks {
+  position: absolute;
+  left: 0;
+  top: 2px;
+}
+.comment summary {
+  list-style: none;
+  cursor: pointer;
+  font-size: 8pt;
+  color: #828282;
+  margin-top: 2px;
+}
+.comment summary::-webkit-details-marker {
+  display: none;
+}
+.comment summary::after {
+  content: " [–]";
+}
+.comment details:not([open]) > summary::after {
+  content: " [+]";
+}
+.by {
+  color: #828282;
+}
+.commtext {
+  font-size: 9pt;
+  color: #000;
+  max-width: 1215px;
+  overflow-wrap: anywhere;
+  margin-top: 4px;
+}
+.commtext p {
+  margin: 8px 0 0;
+}
+.commtext a,
+.toptext a {
+  color: #000;
+  text-decoration: underline;
+}
+.commtext pre,
+.toptext pre {
+  overflow: auto;
+  padding: 2px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.more-replies {
+  margin: 8px 0 0;
+  font-size: 8pt;
+}
+.more-replies a,
+.more-replies a:visited {
+  color: #000;
+  text-decoration: underline;
+}
+p.more-replies:has(+ ul.replies) {
+  display: none;
+}
+.comhead {
+  font-size: 8pt;
+  color: #828282;
+}
+.skeleton {
+  color: #828282;
+}
+.meta {
+  font-size: 8pt;
+  color: #828282;
+}
+
+/* footer */
+.rule {
+  height: 2px;
+  margin-top: 10px;
+  background: #ff6600;
+}
+.yclinks,
+.yclinks a,
+.yclinks a:visited {
+  font-size: 8pt;
+  color: #828282;
+}
+.yclinks a:hover {
+  text-decoration: underline;
+}
+
+/* narrow screens, as the original */
+@media only screen and (min-width: 300px) and (max-width: 750px) {
+  #hnmain {
+    width: 100%;
+    min-width: 0;
+  }
+  body {
+    margin: 0;
+  }
+  span.pagetop {
+    display: block;
+    margin: 3px 5px;
+    font-size: 12px;
+    line-height: normal;
+  }
+  span.pagetop b {
+    display: block;
+    font-size: 15px;
+  }
+  .title {
+    font-size: 11pt;
+    line-height: 14pt;
+  }
+  .subtext {
+    font-size: 9pt;
+  }
+  .story {
+    grid-template-columns: 19px 19px 1fr;
+  }
+  .votearrow {
+    transform: scale(1.3, 1.3);
+    margin-right: 6px;
+  }
+  .replies {
+    padding-left: 12px;
+  }
+}

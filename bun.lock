@@ -38,6 +38,18 @@
         "eslint": ">=8",
       },
     },
+    "packages/hn-flow": {
+      "name": "@cjean-fr/hn-flow",
+      "version": "0.0.0",
+      "dependencies": {
+        "@vincle/core": "catalog:",
+        "@vincle/flow": "catalog:",
+      },
+      "devDependencies": {
+        "@types/bun": "catalog:",
+        "typescript": "catalog:",
+      },
+    },
     "packages/i18n-tiny": {
       "name": "@cjean-fr/i18n-tiny",
       "version": "2.0.1",
@@ -159,6 +171,7 @@
     "@typescript-eslint/utils": "^8.72.0",
     "@vincle/core": "0.10.0",
     "@vincle/eslint-plugin": "0.10.0",
+    "@vincle/flow": "0.13.0",
     "bunup": "^0.16.32",
     "eslint": "^10.13.0",
     "fast-check": "^3.23.2",
@@ -196,6 +209,8 @@
     "@cacheable/utils": ["@cacheable/utils@2.5.0", "", { "dependencies": { "hashery": "^1.5.1", "keyv": "^5.6.0" } }, "sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA=="],
 
     "@cjean-fr/eslint-plugin-jsx-string": ["@cjean-fr/eslint-plugin-jsx-string@workspace:packages/eslint-plugin-jsx-string"],
+
+    "@cjean-fr/hn-flow": ["@cjean-fr/hn-flow@workspace:packages/hn-flow"],
 
     "@cjean-fr/i18n-tiny": ["@cjean-fr/i18n-tiny@workspace:packages/i18n-tiny"],
 
@@ -662,6 +677,8 @@
     "@vincle/core": ["@vincle/core@0.10.0", "", { "peerDependencies": { "typescript": ">=5.5" }, "optionalPeers": ["typescript"] }, "sha512-o4swUINZZm6m368bqqCbMgblQoxKvaTRG0+OtwbfNyLuchUb5YvksIrO4luQlghMih1qlQkizxy+7XG5NkDmGg=="],
 
     "@vincle/eslint-plugin": ["@vincle/eslint-plugin@0.10.0", "", { "dependencies": { "@vincle/core": "^0.10.0" }, "peerDependencies": { "eslint": ">=8" } }, "sha512-BtCnHYEp70AcXxo/CTDsQMtR4JXPxycu2MfRymYbgZadak3zcixUZhQakoXo12NmZckfRm45mg8W0QCw4PRAWA=="],
+
+    "@vincle/flow": ["@vincle/flow@0.13.0", "", { "peerDependencies": { "@vincle/core": "^0.10.0" } }, "sha512-JvmcqHjEialFfo8KXUvFgBDTKy7lyX35p8st8YOM3xL4HPUNuj6fpxLUUcClLQ4OiDtrQ9XAbnanQ9fZWlELDg=="],
 
     "@yuku-core/binding-android-arm64": ["@yuku-core/binding-android-arm64@0.19.0", "", { "os": "android", "cpu": "arm64" }, "sha512-wdL2XmTiZixAOaHk9Z0JJZ8u9Qm8d333Zjpc6gaxXFX+UR5BlsfxZ7a2+2Rm71pamppsPYGUGFq2oVLbh6DISw=="],
 

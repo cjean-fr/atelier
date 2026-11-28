@@ -1,0 +1,24 @@
+{
+  "name": "@cjean-fr/hn-flow",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Hacker News on Vincle Flow: the page leaves at once, rows and comments stream in as they arrive.",
+  "author": "Christophe Jean",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/client.js --outfile dist/replies.js --minify",
+    "check": "tsc --noEmit",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "start": "bun run build && bun src/server.tsx",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@vincle/core": "catalog:",
+    "@vincle/flow": "catalog:"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}

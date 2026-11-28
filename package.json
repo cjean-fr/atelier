@@ -9,6 +9,7 @@
     "catalog": {
       "@vincle/core": "0.10.0",
       "@vincle/eslint-plugin": "0.10.0",
+      "@vincle/flow": "0.13.0",
       "@tailwindcss/node": "^4.3.3",
       "@tailwindcss/oxide": "^4.3.3",
       "@types/bun": "^1.4.4",
