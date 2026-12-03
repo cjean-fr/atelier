@@ -45,7 +45,7 @@
     "@vincle/core": "catalog:",
     "@vincle/eslint-plugin": "catalog:",
     "eslint": "catalog:",
-    "tsdown": "^0.23.2",
+    "tsdown": "^0.23.8",
     "typescript": "catalog:",
     "typescript-eslint": "catalog:",
     "zod": "catalog:"
