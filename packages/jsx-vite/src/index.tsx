@@ -19,14 +19,15 @@
  *
  * @module
  */
+import { access, readFile } from "node:fs/promises";
+
 import {
+  type Context,
   context,
+  type JSXNode,
   setContext,
   useContext,
-  type Context,
-  type JSXNode,
 } from "@cjean-fr/jsx-string";
-import { readFile, access } from "node:fs/promises";
 
 /** A single chunk in a Vite manifest. Mirrors `vite.ManifestChunk`. */
 export interface ViteManifestChunk {

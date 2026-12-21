@@ -1,21 +1,22 @@
+import { describe, expect, it } from "bun:test";
+
 import {
+  ATTRIBUTE_NAME_MAP,
   collapseJsxWhitespace,
   escapeAttr,
   escapeJsxText,
+  hasSpreadOrInnerHTML,
   isEventHandlerName,
   isLower,
   isLowercaseTag,
   isUrlAttribute,
   isValidAttrName,
   isVoidElement,
-  hasSpreadOrInnerHTML,
   remapAttrName,
   RUNTIME_SOURCE,
-  VOID_ELEMENTS,
   URL_ATTRIBUTES,
-  ATTRIBUTE_NAME_MAP,
+  VOID_ELEMENTS,
 } from "./index.js";
-import { describe, it, expect } from "bun:test";
 
 describe("precompile-core", () => {
   describe("isLower", () => {

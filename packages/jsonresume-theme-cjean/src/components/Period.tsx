@@ -1,6 +1,7 @@
+import type { JSX } from "@vincle/core";
+
 import { t } from "../lib/i18n.js";
 import DateTime, { type DateTimeProps } from "./DateTime.js";
-import type { JSX } from "@vincle/core";
 
 interface PeriodProps extends JSX.HTMLAttributes {
   startDate?: string | Date;

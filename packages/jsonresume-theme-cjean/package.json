@@ -69,7 +69,7 @@
     "build": "tsdown",
     "check": "bun check",
     "test": "bun run build && node --test test/*.test.mjs",
-    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "format": "bun fmt .",
     "lint": "bun lint .",
     "sample:render": "bun run build && node scripts/render-sample.mjs"
   },

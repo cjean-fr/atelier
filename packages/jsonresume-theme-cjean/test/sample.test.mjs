@@ -1,10 +1,11 @@
-import { render } from "../dist/index.js";
+import assert from "node:assert/strict";
+import { execFile } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
-import assert from "node:assert/strict";
 import test from "node:test";
-import { execFile } from "node:child_process";
 import { promisify } from "node:util";
+
+import { render } from "../dist/index.js";
 
 const execFileAsync = promisify(execFile);
 
@@ -36,7 +37,10 @@ test("the sample.json export is shipped in the published tarball", async () => {
   );
   const [{ files }] = JSON.parse(stdout.slice(stdout.indexOf("[")));
   const names = files.map((f) => f.path);
-  assert.ok(names.includes("sample.json"), `tarball must ship sample.json, got: ${names}`);
+  assert.ok(
+    names.includes("sample.json"),
+    `tarball must ship sample.json, got: ${names}`,
+  );
 });
 
 test("the portrait displays on the right of the summary", async (t) => {
@@ -53,4 +57,3 @@ test("the portrait displays on the right of the summary", async (t) => {
   const html = await render(sample);
   assert.match(html, /resume-about[^"]*sm:flex-row-reverse/);
 });
-

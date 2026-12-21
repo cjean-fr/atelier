@@ -24,18 +24,15 @@
   },
   "lint-staged": {
     "*.{ts,tsx}": [
-      "prettier --write"
+      "bun fmt"
     ],
     "*.json": [
-      "prettier --write"
+      "bun fmt"
     ]
   },
   "devDependencies": {
-    "@trivago/prettier-plugin-sort-imports": "latest",
     "lefthook": "latest",
     "lint-staged": "latest",
-    "prettier": "latest",
-    "prettier-plugin-tailwindcss": "latest",
     "tailwindcss": "latest",
     "turbo": "^2.11.17"
   },

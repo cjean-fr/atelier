@@ -1,6 +1,5 @@
 import { runRule } from "../rule-tester";
 
-
 runRule("no-javascript-urls", {
   valid: [
     '<a href="/home">Home</a>',

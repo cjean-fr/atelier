@@ -1,3 +1,7 @@
+import { describe, it } from "bun:test";
+
+import fc from "fast-check";
+
 // Property-based ("fuzz") security tests. Where escape.test.ts checks known
 // payloads, this file asserts the *invariants* those payloads are examples of:
 // properties that must hold for EVERY possible input. fast-check generates
@@ -6,14 +10,12 @@
 import { renderToString } from "../index.js";
 import { jsx } from "../jsx-runtime.js";
 import {
-  escapeContent,
   escapeAttr,
-  isSafeUrl,
+  escapeContent,
   isSafeSrcset,
+  isSafeUrl,
   isValidAttrName,
 } from "./escape.js";
-import { describe, it } from "bun:test";
-import fc from "fast-check";
 
 // Reverse the escaping. The decode regex matches the exact tokens escape*
 // inserts, left-to-right and non-overlapping — so it is a precise inverse.

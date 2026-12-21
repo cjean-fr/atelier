@@ -52,7 +52,7 @@ The `entry` is the **source path** as Vite sees it. The same string works in bot
 Once per render, call `setVite()`:
 
 ```ts
-import { setVite, loadViteManifest } from "@cjean-fr/jsx-vite";
+import { loadViteManifest, setVite } from "@cjean-fr/jsx-vite";
 
 // Production build: load the manifest produced by `vite build`
 const manifest = await loadViteManifest("dist/.vite/manifest.json");

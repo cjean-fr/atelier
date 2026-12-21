@@ -1,10 +1,10 @@
 import type {
-  TranslationSpec,
-  ValidTranslations,
   CheckParams,
-  TranslatorConfig,
-  Translator,
   InterpolateFn,
+  TranslationSpec,
+  Translator,
+  TranslatorConfig,
+  ValidTranslations,
 } from "./spec";
 
 export function interpolate(
@@ -82,6 +82,5 @@ export function createTypedTranslator<
       [K in keyof S]: CheckParams<V[K] & string, S[K][number]>;
     },
     config?: RequiresInterpolate<T>,
-  ): Translator<S, T> =>
-    createTranslator<S, T, V>(translations, config);
+  ): Translator<S, T> => createTranslator<S, T, V>(translations, config);
 }

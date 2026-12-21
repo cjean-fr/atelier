@@ -1,7 +1,7 @@
 import {
   createTypedTranslator,
-  type ValidTranslations,
   type Translator,
+  type ValidTranslations,
 } from "@cjean-fr/i18n-tiny";
 import type { Renderable } from "@vincle/core";
 

@@ -6,7 +6,13 @@ same pattern.
 ```ts
 import { generateTiles, generateTriangulation } from "@cjean-fr/jittergrid";
 
-const options = { width: 900, height: 300, cellSize: 60, variance: 0.8, seed: 188 };
+const options = {
+  width: 900,
+  height: 300,
+  cellSize: 60,
+  variance: 0.8,
+  seed: 188,
+};
 
 generateTriangulation(options); // "data:image/svg+xml,..." for a CSS background
 generateTiles(options); // { points, shades }, to redraw the pattern yourself

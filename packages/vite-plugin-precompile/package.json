@@ -20,7 +20,8 @@
   "scripts": {
     "build": "bun run build.ts",
     "check": "bun check",
-    "test": "bun test"
+    "test": "bun test",
+    "format": "bun fmt ."
   },
   "dependencies": {
     "@cjean-fr/precompile-core": "workspace:*",

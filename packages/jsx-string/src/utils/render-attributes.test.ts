@@ -1,5 +1,6 @@
+import { describe, expect, it, spyOn } from "bun:test";
+
 import { renderAttributes, renderStyle } from "./render-attributes.js";
-import { expect, describe, it, spyOn } from "bun:test";
 
 const resolve = (v: string | Promise<string>) => Promise.resolve(v);
 

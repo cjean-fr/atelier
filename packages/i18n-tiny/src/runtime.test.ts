@@ -1,11 +1,12 @@
+import { describe, expect, it, mock } from "bun:test";
+
 import {
   createTranslator,
   createTypedTranslator,
   interpolate,
-  type ValidTranslations,
   type TranslatorConfig,
+  type ValidTranslations,
 } from "./index";
-import { describe, it, expect, mock } from "bun:test";
 
 type UserSpec = {
   welcome: readonly ["name", "age"];

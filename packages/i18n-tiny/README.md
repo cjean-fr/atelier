@@ -109,7 +109,7 @@ const t = createTranslator<AppTranslationSpec>(en);
 Derive the spec automatically from your source translation. Great for rapid prototyping or migrating existing JSON. Promote to an explicit `type Spec` once stable.
 
 ```typescript
-import { type InferSpec, createTypedTranslator } from "@cjean-fr/i18n-tiny";
+import { createTypedTranslator, type InferSpec } from "@cjean-fr/i18n-tiny";
 
 const baseEn = {
   welcome: "Welcome {name}",

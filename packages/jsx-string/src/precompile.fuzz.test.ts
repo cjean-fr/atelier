@@ -1,13 +1,15 @@
+import { describe, expect, it } from "bun:test";
+
+import fc from "fast-check";
+
 // Locks the "one coercion core" deepening: `jsxEscape` is now an alias of
 // `renderChild`, so the precompile escape path and the dynamic render path are
 // the same descent by construction. These property-based tests assert that
 // guarantee at the core interface, so a future change can't silently re-fork it.
-import { renderToString, raw } from "./index.js";
+import { raw, renderToString } from "./index.js";
 import { jsx } from "./jsx-runtime.js";
 import { jsxEscape, jsxTemplate } from "./precompile.js";
 import { renderChild } from "./utils/render-child.js";
-import { describe, it, expect } from "bun:test";
-import fc from "fast-check";
 
 // Recursive JSXNode arbitrary WITHOUT RawString: every string leaf is untrusted,
 // so the whole output must be free of raw angle brackets. Includes nested arrays

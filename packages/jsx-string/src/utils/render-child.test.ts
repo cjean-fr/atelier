@@ -1,6 +1,7 @@
-import { RawString, raw } from "../core/types.js";
+import { describe, expect, it } from "bun:test";
+
+import { raw, RawString } from "../core/types.js";
 import { renderChild } from "./render-child.js";
-import { expect, describe, it } from "bun:test";
 
 describe("renderChild", () => {
   it("should handle a mixed sync + async array", async () => {

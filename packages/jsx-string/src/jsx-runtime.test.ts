@@ -1,15 +1,16 @@
+import { describe, expect, it } from "bun:test";
+
 import { renderToString } from "./index.js";
 import * as JSXDevRuntime from "./jsx-dev-runtime.js";
 import { jsxDEV } from "./jsx-dev-runtime.js";
 import * as JSXRuntime from "./jsx-runtime.js";
 import {
+  Fragment,
   jsx,
   jsxAttr,
   jsxEscape,
   jsxTemplate,
-  Fragment,
 } from "./jsx-runtime.js";
-import { describe, it, expect } from "bun:test";
 
 describe("JSX Runtime Export Contract", () => {
   it("jsx-runtime should export standard factories (but NOT jsxDEV)", () => {

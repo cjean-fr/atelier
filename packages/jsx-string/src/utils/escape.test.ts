@@ -1,12 +1,13 @@
+import { describe, expect, it } from "bun:test";
+
 import {
-  escapeContent,
   escapeAttr,
+  escapeContent,
   isSafeSrcset,
   isSafeUrl,
   isValidAttrName,
   sanitize,
 } from "./escape.js";
-import { describe, it, expect } from "bun:test";
 
 describe("escape utilities", () => {
   describe("escapeContent", () => {

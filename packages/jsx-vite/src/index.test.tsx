@@ -1,7 +1,9 @@
 // @jsxImportSource @cjean-fr/jsx-string
+import { describe, expect, it } from "bun:test";
+
+import { renderToString, withScope } from "@cjean-fr/jsx-string";
+
 import { Asset, assetUrl, setVite, type ViteManifest } from "./index.js";
-import { withScope, renderToString } from "@cjean-fr/jsx-string";
-import { describe, it, expect } from "bun:test";
 
 async function render(node: unknown): Promise<string> {
   return renderToString(node as Parameters<typeof renderToString>[0]);

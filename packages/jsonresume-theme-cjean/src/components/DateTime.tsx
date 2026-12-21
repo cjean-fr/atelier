@@ -1,5 +1,6 @@
-import { dateFormatter } from "../lib/i18n.js";
 import type { JSX } from "@vincle/core";
+
+import { dateFormatter } from "../lib/i18n.js";
 
 export interface DateTimeProps extends JSX.HTMLAttributes {
   date: Date | string;

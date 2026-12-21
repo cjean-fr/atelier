@@ -2,6 +2,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { parseArgs } from "node:util";
+
 import { render } from "../dist/index.js";
 
 async function main() {
@@ -37,7 +38,7 @@ Options:
     await writeFile(outputPath, html);
     console.log(`✅ Successfully exported resume to ${output}`);
   } catch (error) {
-    if (error.code === 'ENOENT') {
+    if (error.code === "ENOENT") {
       console.error(`❌ Error: File not found: ${error.path}`);
     } else {
       console.error(`❌ Error: ${error.message}`);

@@ -1,4 +1,4 @@
-import type { JSXNode, HTMLAttributes } from "../core/types.js";
+import type { HTMLAttributes, JSXNode } from "../core/types.js";
 import { RawString } from "../core/types.js";
 import { isValidTagName } from "./escape.js";
 import { renderAttributes } from "./render-attributes.js";

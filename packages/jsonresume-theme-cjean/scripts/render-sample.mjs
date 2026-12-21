@@ -1,4 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
+
 import { render } from "../dist/index.js";
 
 /**
@@ -15,5 +16,8 @@ const portrait = await readFile(
 );
 sample.basics.image = `data:image/jpeg;base64,${portrait.toString("base64")}`;
 sample.meta.themeConfig.seo = { robots: "noindex, follow" };
-await writeFile(new URL("../sample.html", import.meta.url), await render(sample));
+await writeFile(
+  new URL("../sample.html", import.meta.url),
+  await render(sample),
+);
 console.log("Wrote sample.html");

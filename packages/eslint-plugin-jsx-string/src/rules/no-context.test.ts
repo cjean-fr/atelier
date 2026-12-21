@@ -1,6 +1,5 @@
 import { runRule } from "../rule-tester";
 
-
 runRule("no-context", {
   valid: [
     "const Foo = createSomethingElse();",

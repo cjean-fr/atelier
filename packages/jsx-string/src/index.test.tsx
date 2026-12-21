@@ -1,7 +1,8 @@
+import { describe, expect, it } from "bun:test";
+
 import type { JSXNode } from "./core/types.js";
 import * as Main from "./index.js";
 import { renderToString } from "./index.js";
-import { describe, it, expect } from "bun:test";
 
 describe("Main Entry Point API Contract", () => {
   it("should export core rendering, fragments and trust markers", () => {

@@ -24,6 +24,7 @@ Alias for `isLower`. Explicit semantic name for tag checks.
 ### `normalizeText(text: string): string`
 
 Normalizes JSX whitespace to match browser rendering:
+
 - Strips leading/trailing newlines
 - Replaces internal newlines with spaces
 

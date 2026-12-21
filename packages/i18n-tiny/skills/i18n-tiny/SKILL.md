@@ -39,9 +39,10 @@ export type AppTranslationSpec = {
 Use `createTypedTranslator` to enforce keys AND inline placeholders in a single call. It catches typos like `{nom}` instead of `{name}` at compile time.
 
 ```typescript
+import { createTypedTranslator } from "@cjean-fr/i18n-tiny";
+
 // i18n.ts
 import type { AppTranslationSpec } from "../types/i18n";
-import { createTypedTranslator } from "@cjean-fr/i18n-tiny";
 
 export const t = createTypedTranslator<AppTranslationSpec>()({
   welcome: "Welcome back, {name}!",
@@ -62,9 +63,10 @@ t("logout"); // "Sign Out"
 If you prefer to keep translations in separate files (one per locale), use `createTranslator`:
 
 ```typescript
+import { createTranslator, type ValidTranslations } from "@cjean-fr/i18n-tiny";
+
 // locales/en.ts
 import type { AppTranslationSpec } from "../types/i18n";
-import { createTranslator, type ValidTranslations } from "@cjean-fr/i18n-tiny";
 
 const en = {
   welcome: "Welcome back, {name}!",

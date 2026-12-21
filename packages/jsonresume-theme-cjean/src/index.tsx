@@ -1,10 +1,11 @@
+import { raw, renderToString } from "@vincle/core";
+
 import Layout from "./components/Layout.js";
 import ResumeBody from "./components/ResumeBody.js";
 import { init } from "./lib/i18n.js";
 import { getLogoFromUrl, getPictureFromEmail } from "./lib/image.js";
 import { compileStyles } from "./lib/styles.js";
 import { ResumeSchema } from "./schema.js";
-import { raw, renderToString } from "@vincle/core";
 
 /**
  *

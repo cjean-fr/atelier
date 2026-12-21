@@ -1,6 +1,5 @@
 import { runRule } from "../rule-tester";
 
-
 runRule("no-react-imports", {
   valid: [
     'import { renderToString } from "@cjean-fr/jsx-string";',

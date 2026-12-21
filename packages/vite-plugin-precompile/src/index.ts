@@ -1,9 +1,10 @@
+import { RUNTIME_SOURCE } from "@cjean-fr/precompile-core";
+import type { Plugin, ResolvedConfig } from "vite";
+
 import precompileTransform, {
   type PluginConfig,
   type RenderAttr,
 } from "./transformer.js";
-import { RUNTIME_SOURCE } from "@cjean-fr/precompile-core";
-import type { Plugin, ResolvedConfig } from "vite";
 
 export type { PluginConfig };
 

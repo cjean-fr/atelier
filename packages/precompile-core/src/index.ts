@@ -1,9 +1,9 @@
 import {
-  VOID_ELEMENTS,
-  URL_ATTRIBUTES,
   ATTRIBUTE_NAME_MAP,
   escapeAttr,
   isValidAttrName,
+  URL_ATTRIBUTES,
+  VOID_ELEMENTS,
 } from "@cjean-fr/jsx-string/html";
 
 export {

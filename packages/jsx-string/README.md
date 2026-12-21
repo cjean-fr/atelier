@@ -131,10 +131,10 @@ Per-request context with **typed keys** — `AsyncLocalStorage`-backed, no provi
 ```tsx
 import {
   context,
-  useContext,
-  setContext,
-  withScope,
   renderToString,
+  setContext,
+  useContext,
+  withScope,
 } from "@cjean-fr/jsx-string";
 
 // Define context keys at module level — same key always resolves to the same

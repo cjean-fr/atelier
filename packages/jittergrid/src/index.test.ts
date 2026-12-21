@@ -1,5 +1,6 @@
-import { generateTiles, generateTriangulation } from "./index";
 import { describe, expect, it } from "bun:test";
+
+import { generateTiles, generateTriangulation } from "./index";
 
 const options = {
   width: 120,

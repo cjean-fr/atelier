@@ -1,5 +1,4 @@
-import { build } from "bun";
-import { $ } from "bun";
+import { $, build } from "bun";
 
 await build({
   entrypoints: ["./src/index.ts", "./src/transformer.ts"],

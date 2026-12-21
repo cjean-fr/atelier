@@ -1,0 +1,4 @@
+[fmt]
+sortImports = true
+sortTailwindcss = true
+ignorePatterns = ["packages/static-site-bundle/**"]

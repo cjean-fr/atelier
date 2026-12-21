@@ -28,7 +28,7 @@
   "scripts": {
     "build": "pkgroll --minify",
     "check": "bun check",
-    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "format": "bun fmt .",
     "test": "bun test"
   },
   "devDependencies": {

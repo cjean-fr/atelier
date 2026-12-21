@@ -1,7 +1,9 @@
-import precompileTransform from "./transformer.js";
+import { describe, expect, it } from "bun:test";
+
 import { jsxAttr } from "@cjean-fr/jsx-string/jsx-runtime";
-import { TraceMap, originalPositionFor } from "@jridgewell/trace-mapping";
-import { describe, it, expect } from "bun:test";
+import { originalPositionFor, TraceMap } from "@jridgewell/trace-mapping";
+
+import precompileTransform from "./transformer.js";
 
 const RT = "@cjean-fr/jsx-string/jsx-runtime";
 

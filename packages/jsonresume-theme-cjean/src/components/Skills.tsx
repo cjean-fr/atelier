@@ -1,7 +1,8 @@
+import type { JSX } from "@vincle/core";
+
 import { t } from "../lib/i18n.js";
 import type { Resume } from "../schema.js";
 import Section from "./Section.js";
-import type { JSX } from "@vincle/core";
 
 interface SkillsProps extends JSX.HTMLAttributes {
   skills: Resume["skills"];

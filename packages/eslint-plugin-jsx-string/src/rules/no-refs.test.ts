@@ -1,6 +1,5 @@
 import { runRule } from "../rule-tester";
 
-
 runRule("no-refs", {
   valid: ['<input id="field" />', '<div data-ref="not-a-ref" />'],
   invalid: [

@@ -1,5 +1,6 @@
+import { describe, expect, it } from "bun:test";
+
 import plugin from "./index.js";
-import { describe, it, expect } from "bun:test";
 
 describe("plugin index", () => {
   it("default exports the plugin object", () => {

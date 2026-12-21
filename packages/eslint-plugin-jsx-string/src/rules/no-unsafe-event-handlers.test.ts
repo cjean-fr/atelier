@@ -1,6 +1,5 @@
 import { runRule } from "../rule-tester";
 
-
 runRule("no-unsafe-event-handlers", {
   valid: [
     '<button class="btn">Click me</button>',

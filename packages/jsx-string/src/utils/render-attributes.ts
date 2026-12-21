@@ -1,8 +1,8 @@
 import type { CSSProperties, HTMLAttributes } from "../core/types.js";
 import {
   escapeAttr,
-  isSafeUrl,
   isSafeSrcset,
+  isSafeUrl,
   isValidAttrName,
   sanitize,
   URL_ATTRIBUTES,

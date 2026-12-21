@@ -1,6 +1,7 @@
-import { render } from "../dist/index.js";
 import assert from "node:assert/strict";
 import test from "node:test";
+
+import { render } from "../dist/index.js";
 
 /**
  * The Iconify API only serves `/{prefix}/{name}.svg`; the legacy

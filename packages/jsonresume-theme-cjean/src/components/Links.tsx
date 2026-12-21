@@ -1,7 +1,8 @@
+import type { JSX } from "@vincle/core";
+
 import { t } from "../lib/i18n.js";
 import type { Resume } from "../schema.js";
 import { getIcon } from "./Icons.js";
-import type { JSX } from "@vincle/core";
 
 function buildMapsUri(address: string) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;

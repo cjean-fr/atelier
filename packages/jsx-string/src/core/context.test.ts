@@ -1,11 +1,12 @@
+import { describe, expect, it } from "bun:test";
+
 import {
   context,
   setContext,
+  snapshot,
   useContext,
   withScope,
-  snapshot,
 } from "./context.js";
-import { expect, describe, it } from "bun:test";
 
 const UserToken = context<{ name: string }>("test:user");
 const PluginToken = context<{ items: string[] }>("test:plugin");

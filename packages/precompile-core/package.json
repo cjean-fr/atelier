@@ -9,7 +9,8 @@
   ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
-    "test": "bun test"
+    "test": "bun test",
+    "format": "bun fmt ."
   },
   "dependencies": {
     "@cjean-fr/jsx-string": "workspace:*"

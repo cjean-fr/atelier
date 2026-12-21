@@ -1,5 +1,6 @@
-import { getIcon } from "./Icons.js";
 import { type JSX } from "@vincle/core";
+
+import { getIcon } from "./Icons.js";
 
 interface FloatingButtonProps extends JSX.HTMLAttributes {
   text: string;

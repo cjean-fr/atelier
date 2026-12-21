@@ -1,4 +1,4 @@
-import type { Component, JSXNode, HTMLAttributes } from "./core/types.js";
+import type { Component, HTMLAttributes, JSXNode } from "./core/types.js";
 import { RawString, type RenderResult } from "./core/types.js";
 import { renderChild } from "./utils/render-child.js";
 import { renderElement } from "./utils/render-element.js";

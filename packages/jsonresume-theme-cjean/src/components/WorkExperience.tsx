@@ -1,8 +1,9 @@
+import type { JSX } from "@vincle/core";
+
 import { t } from "../lib/i18n.js";
 import { type Resume } from "../schema.js";
 import Period from "./Period.js";
 import Section from "./Section.js";
-import type { JSX } from "@vincle/core";
 
 interface WorkExperienceProps extends JSX.HTMLAttributes {
   works: Resume["work"];

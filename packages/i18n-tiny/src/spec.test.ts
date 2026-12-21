@@ -1,11 +1,12 @@
+import { describe, expect, it } from "bun:test";
+
 import {
   createTranslator,
   createTypedTranslator,
-  type ValidTranslations,
-  type InferSpec,
   type ExtractParams,
+  type InferSpec,
+  type ValidTranslations,
 } from "./index";
-import { describe, it, expect } from "bun:test";
 
 type UserSpec = {
   welcome: readonly ["name", "age"];

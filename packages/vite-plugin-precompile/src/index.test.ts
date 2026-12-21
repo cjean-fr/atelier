@@ -1,5 +1,6 @@
+import { describe, expect, it } from "bun:test";
+
 import precompile, { type PluginConfig } from "./index.js";
-import { describe, it, expect } from "bun:test";
 
 describe("vite-plugin-precompile", () => {
   function callTransform(

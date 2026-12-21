@@ -1,3 +1,5 @@
+import { describe, expect, it } from "bun:test";
+
 /**
  * ASVS 5.0 Compliance Tests — Verification Suite
  *
@@ -7,16 +9,15 @@
  *
  * Target level: L3 (rigorous) for all applicable requirements.
  */
-import { renderToString, raw } from "./index.js";
+import { raw, renderToString } from "./index.js";
 import {
-  escapeContent,
   escapeAttr,
-  isSafeUrl,
+  escapeContent,
   isSafeSrcset,
-  isValidTagName,
+  isSafeUrl,
   isValidAttrName,
+  isValidTagName,
 } from "./utils/escape.js";
-import { describe, it, expect } from "bun:test";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // V1 Encoding and Sanitization

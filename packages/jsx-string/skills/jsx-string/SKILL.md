@@ -85,14 +85,19 @@ const UserCard = async ({ id }: { id: string }) => {
 
 // ✅ Parallel fetches for independent data
 const Dashboard = async ({ userId }: { userId: string }) => {
-  const [user, posts] = await Promise.all([fetchUser(userId), fetchPosts(userId)]);
-  return <div>{user.name} — {posts.length} posts</div>;
+  const [user, posts] = await Promise.all([
+    fetchUser(userId),
+    fetchPosts(userId),
+  ]);
+  return (
+    <div>
+      {user.name} — {posts.length} posts
+    </div>
+  );
 };
 
 // ✅ Promise as child — resolved automatically
-const html = await renderToString(
-  <div>{Promise.resolve("async text")}</div>,
-);
+const html = await renderToString(<div>{Promise.resolve("async text")}</div>);
 // => <div>async text</div>
 
 // ❌ Rendering a Promise without await on renderToString — will hang
@@ -177,7 +182,9 @@ await withScope(async () => {
 // React: hooks + useEffect
 const Page = () => {
   const [data, setData] = useState(null);
-  useEffect(() => { setData(fetchData()); }, []);
+  useEffect(() => {
+    setData(fetchData());
+  }, []);
   return data ? <Content data={data} /> : <Loading />;
 };
 

@@ -1,6 +1,7 @@
+import { describe, expect, it, spyOn } from "bun:test";
+
 import { RawString } from "../core/types.js";
 import { renderElement } from "./render-element.js";
-import { expect, describe, it, spyOn } from "bun:test";
 
 describe("renderElement — tag name validation", () => {
   it("should render valid HTML tags", () => {

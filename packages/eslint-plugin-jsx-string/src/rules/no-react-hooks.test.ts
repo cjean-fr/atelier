@@ -1,6 +1,5 @@
 import { runRule } from "../rule-tester";
 
-
 runRule("no-react-hooks", {
   valid: [
     "const data = fetchData();",

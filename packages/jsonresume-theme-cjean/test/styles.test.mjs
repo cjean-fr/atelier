@@ -1,8 +1,9 @@
-import { render } from "../dist/index.js";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import test from "node:test";
+
+import { render } from "../dist/index.js";
 
 const minimal = {
   basics: { name: "Example" },

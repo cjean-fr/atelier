@@ -52,7 +52,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "check": "bun check",
-    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "format": "bun fmt .",
     "test": "bun test"
   },
   "devDependencies": {

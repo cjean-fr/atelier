@@ -1,7 +1,8 @@
+import { type JSX } from "@vincle/core";
+
 import { dateFormatter, tx } from "../lib/i18n.js";
 import type { Resume } from "../schema.js";
 import DateTime from "./DateTime.js";
-import { type JSX } from "@vincle/core";
 
 interface FooterProps extends JSX.HTMLAttributes {
   meta: Resume["meta"];

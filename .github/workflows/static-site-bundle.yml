@@ -1,5 +1,5 @@
 name: Static Site Bundle CI
-on: [ push, pull_request ]
+on: [push, pull_request]
 defaults:
   run:
     working-directory: packages/static-site-bundle
@@ -17,14 +17,14 @@ jobs:
           # and the branch shipped nothing after v8.0.15 (2026-07-29), so no
           # installable 8.0.x is left and Composer refuses to resolve it.
           # PHP 8.4 stays covered — 8.1 requires php >= 8.4.1.
-          - php: '8.4'
-            symfony: '8.1.*'
+          - php: "8.4"
+            symfony: "8.1.*"
             experimental: false
-          - php: '8.5'
-            symfony: '8.1.*'
+          - php: "8.5"
+            symfony: "8.1.*"
             experimental: false
-          - php: '8.5'
-            symfony: '8.2.x-dev'
+          - php: "8.5"
+            symfony: "8.2.x-dev"
             experimental: true
     continue-on-error: ${{ matrix.experimental }}
     steps:
@@ -62,7 +62,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.5'
+          php-version: "8.5"
           extensions: mbstring, dom, xml, xmlwriter
           coverage: none
           tools: composer:2.10.3
@@ -70,19 +70,19 @@ jobs:
       - run: composer test:fuzz
         env:
           SSG_FUZZ_SEED: ${{ matrix.seed }}
-          SSG_FUZZ_CASES: '5000'
+          SSG_FUZZ_CASES: "5000"
   example:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
       - uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.5'
+          php-version: "8.5"
           extensions: mbstring, dom, xml
           tools: composer:2.10.3
       - uses: actions/setup-node@v6
         with:
-          node-version: '24'
+          node-version: "24"
           cache: npm
           cache-dependency-path: packages/static-site-bundle/examples/package-lock.json
       - run: composer install --prefer-dist --no-interaction
@@ -91,7 +91,7 @@ jobs:
       - run: php examples/bin/console ssg:generate
         env:
           APP_ENV: prod
-          APP_DEBUG: '0'
+          APP_DEBUG: "0"
           APP_SECRET: ci-example-secret
       - run: test -f examples/var/static/articles/bonjour-symfony/index.html
       - run: npm ci --prefix examples/bundle-docs
@@ -99,7 +99,7 @@ jobs:
       - run: php examples/bundle-docs/bin/console ssg:generate
         env:
           APP_ENV: prod
-          APP_DEBUG: '0'
+          APP_DEBUG: "0"
           APP_SECRET: ci-bundle-docs-secret
       - run: php examples/bundle-docs/tools/verify.php
         env:

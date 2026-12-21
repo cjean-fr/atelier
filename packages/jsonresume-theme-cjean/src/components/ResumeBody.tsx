@@ -1,3 +1,5 @@
+import { type JSX } from "@vincle/core";
+
 import { t } from "../lib/i18n.js";
 import type { Resume } from "../schema.js";
 import Banner from "./Banner.js";
@@ -10,7 +12,6 @@ import { ProfilePageJsonLd } from "./ProfilePageJsonLd.js";
 import Projects from "./Projects.js";
 import Skills from "./Skills.js";
 import WorkExperience from "./WorkExperience.js";
-import { type JSX } from "@vincle/core";
 
 interface ResumeBodyProps extends JSX.HTMLAttributes {
   resume: Resume;
