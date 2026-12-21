@@ -9,9 +9,6 @@ on:
         required: true
         type: choice
         options:
-          - eslint-plugin-jsx-string
-          - jsx-string
-          - jsx-vite
           - i18n-tiny
           - jsonresume-theme-cjean
           - jittergrid
