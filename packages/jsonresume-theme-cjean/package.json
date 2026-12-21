@@ -42,8 +42,6 @@
     "@types/react": "catalog:",
     "@vincle/core": "catalog:",
     "@vincle/eslint-plugin": "catalog:",
-    "tsdown": "^0.23.11",
-    "typescript": "catalog:",
     "zod": "catalog:"
   },
   "exports": {
@@ -66,7 +64,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "tsdown",
+    "build": "bun run build.ts",
     "check": "bun check",
     "test": "bun run build && node --test test/*.test.mjs",
     "format": "bun fmt .",
