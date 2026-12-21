@@ -26,15 +26,13 @@
     "access": "public"
   },
   "scripts": {
-    "build": "pkgroll --minify",
+    "build": "rm -rf dist && bun build --dts --minify --target=node --outdir=dist src/index.ts",
     "check": "bun check",
     "format": "bun fmt .",
     "test": "bun test"
   },
   "devDependencies": {
-    "@types/bun": "catalog:",
-    "pkgroll": "catalog:",
-    "typescript": "catalog:"
+    "@types/bun": "catalog:"
   },
   "files": [
     "dist",
