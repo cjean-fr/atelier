@@ -41,7 +41,7 @@
   },
   "scripts": {
     "build": "pkgroll --minify",
-    "check": "tsc --noEmit",
+    "check": "bun check",
     "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
     "test": "bun test",
     "test:coverage": "bun test --coverage",

@@ -51,7 +51,7 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
-    "check": "tsc --noEmit",
+    "check": "bun check",
     "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
     "test": "bun test"
   },

@@ -71,7 +71,7 @@
   ],
   "scripts": {
     "build": "tsdown",
-    "check": "tsc --noEmit",
+    "check": "bun check",
     "test": "bun run build && node --test test/*.test.mjs",
     "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
     "lint": "eslint .",

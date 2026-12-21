@@ -38,7 +38,7 @@
   },
   "scripts": {
     "build": "bunup src/index.tsx --format esm --minify --jsx.import-source @cjean-fr/jsx-string --external @cjean-fr/jsx-string",
-    "check": "tsc --noEmit",
+    "check": "bun check",
     "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
     "test": "bun test"
   },

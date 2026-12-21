@@ -39,7 +39,7 @@
   "scripts": {
     "build": "tsc",
     "test": "bun test",
-    "check": "tsc --noEmit",
+    "check": "bun check",
     "format": "prettier --write \"**/*.{ts,json,md}\""
   },
   "peerDependencies": {
