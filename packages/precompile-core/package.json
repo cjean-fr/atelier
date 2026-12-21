@@ -8,11 +8,15 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build": "rm -rf dist && bun build --dts --target=node --external='@cjean-fr/jsx-string/*' --outdir=dist src/index.ts && rm -f dist/*.aot.ts",
     "test": "bun test",
-    "format": "bun fmt ."
+    "format": "bun fmt .",
+    "check": "bun check"
   },
   "dependencies": {
     "@cjean-fr/jsx-string": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:"
   }
 }

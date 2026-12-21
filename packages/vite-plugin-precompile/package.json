@@ -18,7 +18,7 @@
     }
   },
   "scripts": {
-    "build": "bun run build.ts",
+    "build": "rm -rf dist && bun build --dts --target=node --external=typescript --external=vite --external=oxc-parser --external=magic-string --external=@cjean-fr/precompile-core --outdir=dist src/index.ts src/transformer.ts && rm -f dist/*.aot.ts",
     "check": "bun check",
     "test": "bun test",
     "format": "bun fmt ."

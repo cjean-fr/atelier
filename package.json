@@ -16,7 +16,6 @@
       "@types/react": "^19.3.4",
       "fast-check": "^3.23.2",
       "tailwindcss": "^4.3.5",
-      "typescript": "^6.0.3",
       "zod": "^4.6.7"
     }
   },
@@ -33,9 +32,6 @@
     "lint-staged": "latest",
     "tailwindcss": "latest",
     "turbo": "^2.11.17"
-  },
-  "peerDependencies": {
-    "typescript": "^6.0.3"
   },
   "scripts": {
     "build": "turbo build",

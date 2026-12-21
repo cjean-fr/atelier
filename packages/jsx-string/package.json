@@ -50,7 +50,7 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build": "rm -rf dist && bun build --dts --splitting --target=node --root=src --outdir=dist src/index.ts src/jsx-runtime.ts src/jsx-dev-runtime.ts src/utils/html.ts",
     "check": "bun check",
     "format": "bun fmt .",
     "test": "bun test"
@@ -58,8 +58,7 @@
   "devDependencies": {
     "@types/react": "catalog:",
     "@types/bun": "catalog:",
-    "fast-check": "catalog:",
-    "typescript": "catalog:"
+    "fast-check": "catalog:"
   },
   "peerDependencies": {
     "@types/react": "^19.3.0"
