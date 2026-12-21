@@ -16,15 +16,9 @@
       "@types/react": "^19.3.4",
       "bunup": "^0.16.32",
       "pkgroll": "^2.29.1",
-      "eslint": "^10.17.0",
       "fast-check": "^3.23.2",
       "tailwindcss": "^4.3.5",
       "typescript": "^6.0.3",
-      "typescript-eslint": "^8.76.0",
-      "@typescript-eslint/parser": "^8.76.0",
-      "@typescript-eslint/eslint-plugin": "^8.76.0",
-      "@typescript-eslint/utils": "^8.76.0",
-      "@typescript-eslint/rule-tester": "^8.76.0",
       "zod": "^4.6.7"
     }
   },
@@ -38,16 +32,12 @@
   },
   "devDependencies": {
     "@trivago/prettier-plugin-sort-imports": "latest",
-    "@typescript-eslint/eslint-plugin": "latest",
-    "@typescript-eslint/parser": "latest",
-    "eslint": "latest",
     "lefthook": "latest",
     "lint-staged": "latest",
     "prettier": "latest",
     "prettier-plugin-tailwindcss": "latest",
     "tailwindcss": "latest",
-    "turbo": "^2.11.17",
-    "typescript-eslint": "latest"
+    "turbo": "^2.11.17"
   },
   "peerDependencies": {
     "typescript": "^6.0.3"

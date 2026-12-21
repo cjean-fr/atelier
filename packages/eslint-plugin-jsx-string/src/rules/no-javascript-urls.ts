@@ -1,6 +1,6 @@
-import { ESLintUtils } from "@typescript-eslint/utils";
+import type { RuleModule } from "../rule.js";
 
-export const noJavascriptUrls = ESLintUtils.RuleCreator.withoutDocs({
+export const noJavascriptUrls: RuleModule = {
   meta: {
     type: "problem",
     docs: {
@@ -12,7 +12,6 @@ export const noJavascriptUrls = ESLintUtils.RuleCreator.withoutDocs({
       noJavascriptUrl: "javascript: URLs are not allowed for security reasons.",
     },
   },
-  defaultOptions: [],
   create(context) {
     return {
       JSXAttribute(node) {
@@ -31,4 +30,4 @@ export const noJavascriptUrls = ESLintUtils.RuleCreator.withoutDocs({
       },
     };
   },
-});
+};

@@ -1,14 +1,7 @@
-import { noReactImports } from "./no-react-imports";
-import * as parser from "@typescript-eslint/parser";
-import { RuleTester } from "@typescript-eslint/rule-tester";
+import { runRule } from "../rule-tester";
 
-const ruleTester = new RuleTester({
-  languageOptions: {
-    parser,
-  },
-});
 
-ruleTester.run("no-react-imports", noReactImports, {
+runRule("no-react-imports", {
   valid: [
     'import { renderToString } from "@cjean-fr/jsx-string";',
     'import fs from "fs";',

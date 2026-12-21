@@ -1,14 +1,7 @@
-import { noReactHooks } from "./no-react-hooks";
-import * as parser from "@typescript-eslint/parser";
-import { RuleTester } from "@typescript-eslint/rule-tester";
+import { runRule } from "../rule-tester";
 
-const ruleTester = new RuleTester({
-  languageOptions: {
-    parser,
-  },
-});
 
-ruleTester.run("no-react-hooks", noReactHooks, {
+runRule("no-react-hooks", {
   valid: [
     "const data = fetchData();",
     "function MyComp() { return null; }",

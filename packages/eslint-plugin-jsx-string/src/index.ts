@@ -16,6 +16,7 @@ const rules = {
 
 /** @deprecated Use the default plugin from @vincle/eslint-plugin instead. */
 const plugin: any = {
+  meta: { name: "@cjean-fr/jsx-string" },
   rules,
 };
 

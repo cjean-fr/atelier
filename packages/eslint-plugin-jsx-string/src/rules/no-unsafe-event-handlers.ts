@@ -1,6 +1,6 @@
-import { ESLintUtils } from "@typescript-eslint/utils";
+import type { RuleModule } from "../rule.js";
 
-export const noUnsafeEventHandlers = ESLintUtils.RuleCreator.withoutDocs({
+export const noUnsafeEventHandlers: RuleModule = {
   meta: {
     type: "suggestion",
     docs: {
@@ -13,7 +13,6 @@ export const noUnsafeEventHandlers = ESLintUtils.RuleCreator.withoutDocs({
         "Event handler attribute detected. @cjean-fr/jsx-string will escape it to ensure HTML validity, but be cautious about the injected JS code.",
     },
   },
-  defaultOptions: [],
   create(context) {
     return {
       JSXAttribute(node) {
@@ -29,4 +28,4 @@ export const noUnsafeEventHandlers = ESLintUtils.RuleCreator.withoutDocs({
       },
     };
   },
-});
+};

@@ -1,19 +1,7 @@
-import { noUnsafeEventHandlers } from "./no-unsafe-event-handlers";
-import * as parser from "@typescript-eslint/parser";
-import { RuleTester } from "@typescript-eslint/rule-tester";
+import { runRule } from "../rule-tester";
 
-const ruleTester = new RuleTester({
-  languageOptions: {
-    parser,
-    parserOptions: {
-      ecmaFeatures: {
-        jsx: true,
-      },
-    },
-  },
-});
 
-ruleTester.run("no-unsafe-event-handlers", noUnsafeEventHandlers, {
+runRule("no-unsafe-event-handlers", {
   valid: [
     '<button class="btn">Click me</button>',
     '<div data-onclick="none"></div>',

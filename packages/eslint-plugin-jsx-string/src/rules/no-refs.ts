@@ -1,6 +1,6 @@
-import { ESLintUtils } from "@typescript-eslint/utils";
+import type { RuleModule } from "../rule.js";
 
-export const noRefs = ESLintUtils.RuleCreator.withoutDocs({
+export const noRefs: RuleModule = {
   meta: {
     type: "problem",
     docs: {
@@ -13,7 +13,6 @@ export const noRefs = ESLintUtils.RuleCreator.withoutDocs({
         "Refs are not compatible with @cjean-fr/jsx-string as there is no DOM access.",
     },
   },
-  defaultOptions: [],
   create(context) {
     return {
       JSXAttribute(node) {
@@ -26,4 +25,4 @@ export const noRefs = ESLintUtils.RuleCreator.withoutDocs({
       },
     };
   },
-});
+};

@@ -40,14 +40,10 @@
     "@cjean-fr/jittergrid": "workspace:*",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
-    "@typescript-eslint/eslint-plugin": "catalog:",
-    "@typescript-eslint/parser": "catalog:",
     "@vincle/core": "catalog:",
     "@vincle/eslint-plugin": "catalog:",
-    "eslint": "catalog:",
     "tsdown": "^0.23.11",
     "typescript": "catalog:",
-    "typescript-eslint": "catalog:",
     "zod": "catalog:"
   },
   "exports": {
@@ -74,7 +70,7 @@
     "check": "bun check",
     "test": "bun run build && node --test test/*.test.mjs",
     "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
-    "lint": "eslint .",
+    "lint": "bun lint .",
     "sample:render": "bun run build && node scripts/render-sample.mjs"
   },
   "type": "module"

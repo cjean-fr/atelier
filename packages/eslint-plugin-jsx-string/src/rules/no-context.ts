@@ -1,6 +1,6 @@
-import { ESLintUtils } from "@typescript-eslint/utils";
+import type { RuleModule } from "../rule.js";
 
-export const noContext = ESLintUtils.RuleCreator.withoutDocs({
+export const noContext: RuleModule = {
   meta: {
     type: "problem",
     docs: {
@@ -13,7 +13,6 @@ export const noContext = ESLintUtils.RuleCreator.withoutDocs({
         "React Context is not compatible with @cjean-fr/jsx-string. Use props or a Registry.",
     },
   },
-  defaultOptions: [],
   create(context) {
     const contextIdentifiers = new Set<string>();
 
@@ -57,4 +56,4 @@ export const noContext = ESLintUtils.RuleCreator.withoutDocs({
       },
     };
   },
-});
+};

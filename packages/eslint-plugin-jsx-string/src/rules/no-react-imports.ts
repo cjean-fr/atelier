@@ -1,6 +1,6 @@
-import { ESLintUtils } from "@typescript-eslint/utils";
+import type { RuleModule } from "../rule.js";
 
-export const noReactImports = ESLintUtils.RuleCreator.withoutDocs({
+export const noReactImports: RuleModule = {
   meta: {
     type: "problem",
     docs: {
@@ -13,7 +13,6 @@ export const noReactImports = ESLintUtils.RuleCreator.withoutDocs({
         "React imports are not compatible with @cjean-fr/jsx-string.",
     },
   },
-  defaultOptions: [],
   create(context) {
     return {
       ImportDeclaration(node) {
@@ -27,4 +26,4 @@ export const noReactImports = ESLintUtils.RuleCreator.withoutDocs({
       },
     };
   },
-});
+};

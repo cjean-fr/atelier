@@ -1,4 +1,4 @@
-import { ESLintUtils } from "@typescript-eslint/utils";
+import type { RuleModule } from "../rule.js";
 
 // React's stateful/effect hooks, which have no meaning in static rendering.
 // `useContext` is deliberately absent: it is part of @cjean-fr/jsx-string's own
@@ -24,7 +24,7 @@ const REACT_HOOKS = new Set<string>([
   "useOptimistic",
 ]);
 
-export const noReactHooks = ESLintUtils.RuleCreator.withoutDocs({
+export const noReactHooks: RuleModule = {
   meta: {
     type: "problem",
     docs: {
@@ -41,7 +41,6 @@ export const noReactHooks = ESLintUtils.RuleCreator.withoutDocs({
         "useEffect is not compatible with @cjean-fr/jsx-string. Fetch data before render.",
     },
   },
-  defaultOptions: [],
   create(context) {
     return {
       CallExpression(node) {
@@ -66,4 +65,4 @@ export const noReactHooks = ESLintUtils.RuleCreator.withoutDocs({
       },
     };
   },
-});
+};
