@@ -23,7 +23,12 @@ final class ControllerMetadataPass implements CompilerPassInterface
                 continue;
             }
             $class = $container->getParameterBag()->resolveValue($definition->getClass());
-            if (is_string($class) && class_exists($class)) {
+            try {
+                $exists = is_string($class) && class_exists($class);
+            } catch (\Error) { // @mago-expect analysis:avoid-catching-error Scanning every definition must skip classes whose optional dependencies are absent.
+                continue; // Optional dependency of the class is not installed.
+            }
+            if ($exists) {
                 if (is_subclass_of($class, \CJean\StaticSiteBundle\Provider\RouteProviderInterface::class)) {
                     $providerClasses[$id] = $class;
                 }
